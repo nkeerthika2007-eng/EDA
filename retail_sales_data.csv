@@ -1,0 +1,504 @@
+Order_ID,Order_Date,Region,Category,Units_Sold,Unit_Price,Discount,Payment_Method,Customer_Type,Sales
+ORD1001,2025-01-01,East,Electronics,7,152.13,0.15,Online,New,905.17
+ORD1002,2025-01-02,South,Books,1,31.02,0.0,Cash,Returning,31.02
+ORD1003,2025-01-03,North,Home & Kitchen,3,56.48,0.15,Online,New,144.02
+ORD1004,2025-01-04,South,Clothing,4,29.83,0.0,Online,New,119.32
+ORD1005,2025-01-05,East,Clothing,6,28.93,0.0,Cash,New,173.58
+ORD1006,2025-01-06,North,Books,1,27.38,0.0,UPI,Returning,27.38
+ORD1007,2025-01-07,West,Electronics,4,184.23,0.1,Cash,Returning,663.23
+ORD1008,2025-01-08,South,Home & Kitchen,2,22.32,0.15,UPI,Returning,37.94
+ORD1009,2025-01-09,West,Electronics,6,37.98,0.1,Cash,New,205.09
+ORD1010,2025-01-10,East,Electronics,5,140.91,0.0,Online,New,704.55
+ORD1011,2025-01-11,South,Home & Kitchen,4,26.32,0.0,UPI,Returning,105.28
+ORD1012,2025-01-12,North,Books,3,29.74,0.2,Cash,Returning,71.38
+ORD1013,2025-01-13,East,Home & Kitchen,2,42.41,0.2,Card,New,67.86
+ORD1014,2025-01-14,South,Books,7,9.32,0.15,Cash,New,55.45
+ORD1015,2025-01-15,North,Home & Kitchen,5,102.26,0.0,UPI,New,511.3
+ORD1016,2025-01-16,West,Books,3,9.97,0.2,UPI,Returning,23.93
+ORD1017,2025-01-17,South,Home & Kitchen,3,39.9,0.15,Cash,New,101.74
+ORD1018,2025-01-18,,Electronics,6,54.95,0.1,Card,Returning,296.73
+ORD1019,2025-01-19,South,Books,6,8.46,0.0,Cash,Returning,50.76
+ORD1020,2025-01-20,South,Clothing,4,11.69,0.2,Cash,Returning,37.41
+ORD1021,2025-01-21,West,Home & Kitchen,3,17.43,0.1,UPI,Returning,47.06
+ORD1022,2025-01-22,East,Clothing,5,23.97,0.0,Card,New,119.85
+ORD1023,2025-01-23,North,Electronics,5,35.41,0.05,UPI,Returning,168.2
+ORD1024,2025-01-24,North,Books,5,22.73,0.1,Card,New,102.29
+ORD1025,2025-01-25,East,Books,1,25.42,0.0,UPI,New,25.42
+ORD1026,2025-01-26,North,Home & Kitchen,4,50.58,0.05,Cash,New,192.2
+ORD1027,2025-01-27,South,Clothing,5,35.44,0.1,Card,New,159.48
+ORD1028,2025-01-28,North,Books,7,20.14,0.2,Cash,New,112.78
+ORD1029,2025-01-29,North,Home & Kitchen,4,97.75,0.0,Card,New,391.0
+ORD1030,2025-01-30,West,Clothing,3,78.09,0.1,Online,New,210.84
+ORD1031,2025-01-31,North,Clothing,4,13.48,0.2,Cash,New,43.14
+ORD1032,2025-02-01,North,Electronics,2,60.39,0.2,UPI,New,96.62
+ORD1033,2025-02-02,West,Electronics,1,71.17,0.2,Cash,New,56.94
+ORD1034,2025-02-03,North,Home & Kitchen,5,36.44,0.0,Card,Returning,182.2
+ORD1035,2025-02-04,West,Books,7,22.14,0.2,Card,New,123.98
+ORD1036,2025-02-05,North,Electronics,6,106.17,0.2,Online,New,509.62
+ORD1037,2025-02-06,North,Books,5,6.48,0.05,Online,New,30.78
+ORD1038,2025-02-07,North,Books,1,16.21,0.1,Card,New,14.59
+ORD1039,2025-02-08,East,Clothing,7,51.9,0.1,UPI,Returning,326.97
+ORD1040,2025-02-09,East,Home & Kitchen,4,21.96,0.1,Card,Returning,79.06
+ORD1041,2025-02-10,South,Electronics,3,187.52,0.05,UPI,Returning,534.43
+ORD1042,2025-02-11,North,Books,7,6.56,0.2,UPI,Returning,36.74
+ORD1043,2025-02-12,North,Home & Kitchen,6,102.63,0.2,UPI,New,492.62
+ORD1044,2025-02-13,East,Clothing,6,17.93,0.05,Cash,Returning,102.2
+ORD1045,2025-02-14,North,Electronics,2,189.5,0.2,Card,New,303.2
+ORD1046,2025-02-15,East,Books,7,32.08,0.05,Online,Returning,213.33
+ORD1047,2025-02-16,East,Clothing,4,88.37,0.15,Cash,New,300.46
+ORD1048,2025-02-17,West,Books,4,29.06,0.1,Online,Returning,104.62
+ORD1049,2025-02-18,South,Home & Kitchen,6,88.39,0.1,Card,New,477.31
+ORD1050,2025-02-19,North,Books,5,24.27,0.0,Cash,Returning,121.35
+ORD1051,2025-02-20,South,Books,2,28.37,0.15,Online,New,48.23
+ORD1052,2025-02-21,West,Electronics,3,51.24,0.05,Card,Returning,146.03
+ORD1053,2025-02-22,East,Clothing,3,52.89,0.05,Online,Returning,150.74
+ORD1054,2025-02-23,East,Clothing,7,51.14,0.0,UPI,Returning,357.98
+ORD1055,2025-02-24,South,Clothing,6,78.61,0.2,Online,New,377.33
+ORD1056,2025-02-25,North,Electronics,3,115.25,0.0,UPI,New,345.75
+ORD1057,2025-02-26,West,Home & Kitchen,6,49.74,0.15,Online,Returning,253.67
+ORD1058,2025-02-27,West,Electronics,6,149.71,0.2,Card,New,718.61
+ORD1059,2025-02-28,West,Home & Kitchen,3,38.11,0.0,UPI,New,114.33
+ORD1060,2025-03-01,West,Home & Kitchen,3,25.7,0.1,UPI,New,69.39
+ORD1061,2025-03-02,South,Books,7,19.34,0.1,Card,New,121.84
+ORD1062,2025-03-03,South,Home & Kitchen,4,52.86,0.05,UPI,New,200.87
+ORD1063,2025-03-04,North,Clothing,2,28.61,0.15,UPI,New,48.64
+ORD1064,2025-03-05,West,Books,6,16.03,0.1,Card,Returning,86.56
+ORD1065,2025-03-06,East,Clothing,5,39.31,0.1,Cash,Returning,176.9
+ORD1066,2025-03-07,South,Clothing,4,36.2,0.1,Cash,New,130.32
+ORD1067,2025-03-08,West,Books,6,16.38,0.2,Online,New,78.62
+ORD1068,2025-03-09,East,Clothing,7,64.86,0.15,Cash,New,385.92
+ORD1069,2025-03-10,West,Electronics,3,82.89,0.05,Card,Returning,236.24
+ORD1070,2025-03-11,West,Clothing,3,85.91,0.2,Card,New,206.18
+ORD1071,2025-03-12,North,Books,2,32.49,0.2,UPI,Returning,51.98
+ORD1072,2025-03-13,South,Electronics,5,118.78,0.2,UPI,Returning,475.12
+ORD1073,2025-03-14,East,Clothing,3,36.27,0.15,Card,Returning,92.49
+ORD1074,2025-03-15,West,Electronics,3,129.41,0.05,Online,New,368.82
+ORD1075,2025-03-16,North,Home & Kitchen,5,95.16,0.15,Cash,Returning,404.43
+ORD1076,2025-03-17,South,Clothing,3,62.21,0.05,Cash,Returning,177.3
+ORD1077,2025-03-18,East,Clothing,4,74.35,0.05,Card,Returning,282.53
+ORD1078,2025-03-19,West,Electronics,4,128.88,0.1,Online,Returning,463.97
+ORD1079,2025-03-20,North,Home & Kitchen,2,74.03,0.2,Card,Returning,118.45
+ORD1080,2025-03-21,East,Home & Kitchen,1,40.24,0.1,UPI,New,36.22
+ORD1081,2025-03-22,South,Books,6,27.05,0.05,UPI,Returning,154.18
+ORD1082,2025-03-23,North,Clothing,1,26.19,0.1,Online,Returning,23.57
+ORD1083,2025-03-24,East,Electronics,3,160.49,0.05,UPI,New,457.4
+ORD1084,2025-03-25,South,Books,5,30.82,0.15,Card,New,130.98
+ORD1085,2025-03-26,East,Home & Kitchen,1,24.95,0.05,UPI,Returning,23.7
+ORD1086,2025-03-27,South,Home & Kitchen,5,72.21,0.1,UPI,New,324.94
+ORD1087,2025-03-28,West,Electronics,6,43.54,0.05,Card,New,248.18
+ORD1088,2025-03-29,North,Clothing,5,68.06,0.05,Card,Returning,323.28
+ORD1089,2025-03-30,West,Books,3,7.53,0.2,Card,Returning,18.07
+ORD1090,2025-03-31,North,Books,1,33.08,0.05,UPI,Returning,31.43
+ORD1091,2025-04-01,East,Clothing,7,20.99,0.0,UPI,New,146.93
+ORD1092,2025-04-02,South,Books,3,33.77,0.05,UPI,New,96.24
+ORD1093,2025-04-03,South,Books,6,29.03,0.1,Cash,Returning,156.76
+ORD1094,2025-04-04,North,Clothing,2,57.49,0.0,Card,Returning,114.98
+ORD1095,2025-04-05,East,Books,2,28.48,0.05,Online,New,54.11
+ORD1096,2025-04-06,North,Clothing,6,73.61,0.0,Online,New,441.66
+ORD1097,2025-04-07,East,Electronics,7,209.48,0.1,Card,New,1319.72
+ORD1098,2025-04-08,East,Home & Kitchen,7,36.83,0.15,UPI,Returning,219.14
+ORD1099,2025-04-09,West,Home & Kitchen,6,69.83,0.2,Card,New,335.18
+ORD1100,2025-04-10,East,Electronics,2,43.53,0.05,UPI,Returning,82.71
+ORD1101,2025-04-11,South,Books,7,23.48,0.2,UPI,New,131.49
+ORD1102,2025-04-12,East,Electronics,5,58.4,0.05,Card,Returning,277.4
+ORD1103,2025-04-13,West,Books,2,21.95,0.15,Card,New,37.32
+ORD1104,2025-04-14,South,Electronics,1,136.62,0.1,UPI,Returning,122.96
+ORD1105,2025-04-15,North,Books,7,18.98,0.15,Cash,Returning,112.93
+ORD1106,2025-04-16,West,Books,2,20.68,0.15,UPI,New,35.16
+ORD1107,2025-04-17,North,Books,6,27.92,0.1,Online,New,150.77
+ORD1108,2025-04-18,East,Home & Kitchen,1,90.33,0.05,UPI,Returning,85.81
+ORD1109,2025-04-19,North,Clothing,2,49.37,0.1,Online,Returning,88.87
+ORD1110,2025-04-20,North,Home & Kitchen,2,70.76,0.2,Card,Returning,113.22
+ORD1111,2025-04-21,West,Clothing,2,84.5,0.2,Cash,Returning,135.2
+ORD1112,2025-04-22,North,Books,5,8.59,0.2,Online,Returning,34.36
+ORD1113,2025-04-23,East,Home & Kitchen,7,23.48,0.0,Card,Returning,164.36
+ORD1114,2025-04-24,East,Clothing,7,17.02,0.1,Online,New,107.23
+ORD1115,2025-04-25,North,Home & Kitchen,6,76.47,0.0,UPI,Returning,458.82
+ORD1116,2025-04-26,North,Home & Kitchen,2,53.02,0.15,UPI,New,90.13
+ORD1117,2025-04-27,West,Electronics,7,175.99,0.2,Cash,New,985.54
+ORD1118,2025-04-28,East,Electronics,4,155.89,0.0,Cash,New,623.56
+ORD1119,2025-04-29,North,Electronics,4,90.06,0.15,Card,New,306.2
+ORD1120,2025-04-30,West,Electronics,5,200.18,0.2,Online,New,800.72
+ORD1121,2025-05-01,South,Clothing,6,71.0,0.2,Cash,Returning,340.8
+ORD1122,2025-05-02,North,Home & Kitchen,7,38.51,0.05,Online,New,256.09
+ORD1123,2025-05-03,West,Home & Kitchen,5,47.69,0.0,UPI,New,238.45
+ORD1124,2025-05-04,North,Clothing,5,35.16,0.2,Cash,New,140.64
+ORD1125,2025-05-05,East,Books,6,9.73,0.2,UPI,Returning,46.7
+ORD1126,2025-05-06,West,Home & Kitchen,2,,0.1,Online,Returning,47.66
+ORD1127,2025-05-07,East,Electronics,3,207.54,0.2,Online,Returning,498.1
+ORD1128,2025-05-08,East,Books,5,18.14,0.0,Online,New,90.7
+ORD1129,2025-05-09,South,Home & Kitchen,1,49.57,0.15,Cash,Returning,42.13
+ORD1130,2025-05-10,North,Home & Kitchen,3,83.51,0.0,Online,Returning,250.53
+ORD1131,2025-05-11,East,Home & Kitchen,6,66.19,0.2,UPI,New,317.71
+ORD1132,2025-05-12,West,Home & Kitchen,7,103.74,0.15,UPI,Returning,617.25
+ORD1133,2025-05-13,North,Electronics,4,177.16,0.2,Online,New,566.91
+ORD1134,2025-05-14,West,Home & Kitchen,3,58.98,0.1,Card,Returning,159.25
+ORD1135,2025-05-15,South,Books,4,16.29,0.0,Cash,Returning,65.16
+ORD1136,2025-05-16,East,Clothing,5,88.93,0.0,Card,New,444.65
+ORD1137,2025-05-17,North,Home & Kitchen,4,82.34,0.05,Cash,Returning,312.89
+ORD1138,2025-05-18,East,Electronics,1,210.48,0.15,UPI,New,178.91
+ORD1139,2025-05-19,North,Clothing,4,19.48,0.0,UPI,New,77.92
+ORD1140,2025-05-20,South,Clothing,3,78.04,0.2,UPI,Returning,187.3
+ORD1141,2025-05-21,East,Books,5,24.11,0.05,UPI,Returning,114.52
+ORD1142,2025-05-22,North,Electronics,7,48.77,0.1,UPI,Returning,307.25
+ORD1143,2025-05-23,South,Clothing,7,57.06,0.05,UPI,Returning,379.45
+ORD1144,2025-05-24,East,Clothing,5,64.89,0.1,Cash,New,292.0
+ORD1145,2025-05-25,North,Books,3,5.37,0.1,Online,Returning,14.5
+ORD1146,2025-05-26,South,Books,4,18.63,0.0,Cash,Returning,74.52
+ORD1147,2025-05-27,South,Electronics,2,185.95,0.1,Cash,Returning,334.71
+ORD1148,2025-05-28,East,Electronics,7,82.6,0.15,Online,Returning,491.47
+ORD1149,2025-05-29,West,Books,6,18.76,0.2,Online,Returning,90.05
+ORD1150,2025-05-30,West,Electronics,6,111.25,0.05,Card,Returning,634.12
+ORD1151,2025-05-31,North,Books,3,14.06,0.2,Cash,New,33.74
+ORD1152,2025-06-01,North,Clothing,3,83.48,0.2,Card,New,200.35
+ORD1153,2025-06-02,North,Books,6,28.44,0.2,Card,New,136.51
+ORD1154,2025-06-03,East,Clothing,4,18.85,0.05,Online,Returning,71.63
+ORD1155,2025-06-04,North,Clothing,5,89.76,0.2,Card,Returning,359.04
+ORD1156,2025-06-05,North,Home & Kitchen,4,98.16,0.1,Online,New,353.38
+ORD1157,2025-06-06,West,Electronics,4,80.36,0.0,Online,Returning,321.44
+ORD1158,2025-06-07,West,Home & Kitchen,5,94.02,0.05,Online,Returning,446.6
+ORD1159,2025-06-08,,Home & Kitchen,6,22.43,0.15,Cash,New,114.39
+ORD1160,2025-06-09,South,Books,3,34.97,0.0,Online,New,104.91
+ORD1161,2025-06-10,East,Books,6,24.97,0.1,Card,Returning,134.84
+ORD1162,2025-06-11,East,Home & Kitchen,2,75.71,0.15,Online,New,128.71
+ORD1163,2025-06-12,North,Clothing,3,17.24,0.0,Card,Returning,51.72
+ORD1164,2025-06-13,East,Clothing,7,81.76,0.1,UPI,Returning,515.09
+ORD1165,2025-06-14,East,Clothing,7,12.32,0.05,Card,Returning,81.93
+ORD1166,2025-06-15,South,Books,7,12.22,0.1,UPI,New,76.99
+ORD1167,2025-06-16,West,Clothing,3,21.44,0.05,Cash,Returning,61.1
+ORD1168,2025-06-17,East,Electronics,6,176.47,0.2,UPI,New,847.06
+ORD1169,2025-06-18,East,Clothing,7,25.86,0.0,Online,New,181.02
+ORD1170,2025-06-19,East,Electronics,7,202.57,0.2,Cash,New,1134.39
+ORD1171,2025-06-20,West,Electronics,1,152.97,0.15,Cash,New,130.02
+ORD1172,2025-06-21,East,Electronics,6,32.05,0.2,Online,New,153.84
+ORD1173,2025-06-22,South,Books,7,5.16,0.2,UPI,Returning,28.9
+ORD1174,2025-06-23,West,Home & Kitchen,6,17.06,0.0,UPI,New,102.36
+ORD1175,2025-06-24,East,Home & Kitchen,2,71.38,0.2,Online,Returning,114.21
+ORD1176,2025-06-25,West,Clothing,6,74.12,0.1,,New,400.25
+ORD1177,2025-06-26,North,Home & Kitchen,1,35.38,0.2,Cash,New,28.3
+ORD1178,2025-06-27,South,Electronics,4,190.63,0.2,UPI,Returning,610.02
+ORD1179,2025-06-28,West,Books,5,6.72,0.1,Card,Returning,30.24
+ORD1180,2025-06-29,East,Home & Kitchen,4,90.49,0.05,Card,Returning,343.86
+ORD1181,2025-06-30,West,Books,5,32.83,0.0,Card,Returning,164.15
+ORD1182,2025-07-01,North,Electronics,2,175.56,0.0,Card,New,351.12
+ORD1183,2025-07-02,North,Clothing,5,65.85,0.05,Cash,New,312.79
+ORD1184,2025-07-03,West,Home & Kitchen,5,94.12,0.2,Card,Returning,376.48
+ORD1185,2025-07-04,South,Clothing,5,13.21,0.1,Cash,Returning,59.45
+ORD1186,2025-07-05,East,Clothing,3,26.14,0.1,Online,New,70.58
+ORD1187,2025-07-06,South,Electronics,3,49.36,0.05,Online,New,140.68
+ORD1188,2025-07-07,South,Clothing,2,50.36,0.1,UPI,Returning,90.65
+ORD1189,2025-07-08,West,Electronics,4,170.31,0.15,Card,Returning,579.05
+ORD1190,2025-07-09,North,Clothing,5,60.4,0.2,Online,New,241.6
+ORD1191,2025-07-10,West,Home & Kitchen,3,95.41,0.15,Card,New,243.3
+ORD1192,2025-07-11,West,Home & Kitchen,3,27.21,0.15,Cash,Returning,69.39
+ORD1193,2025-07-12,East,Home & Kitchen,3,83.99,0.2,Cash,New,201.58
+ORD1194,2025-07-13,South,Clothing,2,25.44,0.1,Card,New,45.79
+ORD1195,2025-07-14,North,Books,5,13.12,0.2,Cash,New,52.48
+ORD1196,2025-07-15,East,Electronics,6,163.43,0.05,Card,Returning,931.55
+ORD1197,2025-07-16,South,Clothing,3,88.42,0.0,Card,New,265.26
+ORD1198,2025-07-17,North,Electronics,7,144.25,0.1,Online,New,908.78
+ORD1199,2025-07-18,South,Clothing,4,14.36,0.0,Online,New,57.44
+ORD1200,2025-07-19,West,Books,2,23.49,0.0,UPI,Returning,46.98
+ORD1201,2025-07-20,South,Clothing,3,13.39,0.2,Online,New,32.14
+ORD1202,2025-07-21,North,Books,1,31.52,0.15,Online,New,26.79
+ORD1203,2025-07-22,East,Clothing,1,66.77,0.05,Online,New,63.43
+ORD1204,2025-07-23,North,Home & Kitchen,3,28.97,0.2,Card,Returning,69.53
+ORD1205,2025-07-24,West,Clothing,4,17.34,0.0,UPI,Returning,69.36
+ORD1206,2025-07-25,West,Clothing,6,24.68,0.05,Cash,Returning,140.68
+ORD1207,2025-07-26,West,Books,1,34.4,0.15,Online,New,29.24
+ORD1208,2025-07-27,West,Books,6,18.76,0.05,Online,Returning,106.93
+ORD1209,2025-07-28,North,Clothing,2,72.73,0.15,UPI,New,123.64
+ORD1210,2025-07-29,North,Books,1,24.09,0.2,Card,Returning,19.27
+ORD1211,2025-07-30,South,Clothing,5,55.79,0.0,Online,New,278.95
+ORD1212,2025-07-31,South,Home & Kitchen,6,26.22,0.0,UPI,Returning,157.32
+ORD1213,2025-08-01,West,Books,5,33.38,0.2,UPI,Returning,133.52
+ORD1214,2025-08-02,East,Clothing,1,34.11,0.1,Online,New,30.7
+ORD1215,2025-08-03,East,Home & Kitchen,1,68.65,0.1,Cash,Returning,61.78
+ORD1216,2025-08-04,West,Clothing,3,65.98,0.1,UPI,New,178.15
+ORD1217,2025-08-05,East,Electronics,4,151.6,0.1,Card,New,545.76
+ORD1218,2025-08-06,South,Electronics,7,208.42,0.15,UPI,New,1240.1
+ORD1219,2025-08-07,South,Clothing,3,21.88,0.1,Online,Returning,59.08
+ORD1220,2025-08-08,East,Books,2,20.25,0.0,UPI,New,40.5
+ORD1221,2025-08-09,North,Electronics,7,103.79,0.15,Cash,Returning,617.55
+ORD1222,2025-08-10,East,Clothing,2,47.93,0.15,UPI,Returning,81.48
+ORD1223,2025-08-11,East,Home & Kitchen,1,23.68,0.0,Online,Returning,23.68
+ORD1224,2025-08-12,East,Electronics,3,51.15,0.05,Online,Returning,145.78
+ORD1225,2025-08-13,East,Home & Kitchen,3,39.25,0.15,Cash,New,100.09
+ORD1226,2025-08-14,West,Clothing,5,34.38,0.15,Online,Returning,146.12
+ORD1227,2025-08-15,West,Books,7,17.84,0.0,Cash,New,124.88
+ORD1228,2025-08-16,East,Home & Kitchen,7,71.88,0.0,UPI,Returning,503.16
+ORD1229,2025-08-17,South,Home & Kitchen,3,74.19,0.1,Cash,New,200.31
+ORD1230,2025-08-18,North,Electronics,7,105.3,0.1,Online,Returning,663.39
+ORD1231,2025-08-19,West,Clothing,5,42.7,0.2,Online,Returning,170.8
+ORD1232,2025-08-20,West,Books,1,11.53,0.1,Card,Returning,10.38
+ORD1233,2025-08-21,East,Electronics,7,139.72,0.2,Cash,New,782.43
+ORD1234,2025-08-22,West,Books,1,14.51,0.05,Card,Returning,13.78
+ORD1235,2025-08-23,West,Clothing,5,12.88,0.1,Cash,New,57.96
+ORD1236,2025-08-24,West,Home & Kitchen,6,53.0,0.0,Cash,New,318.0
+ORD1237,2025-08-25,East,Home & Kitchen,2,58.47,0.1,UPI,New,105.25
+ORD1238,2025-08-26,North,Clothing,2,28.05,0.0,Online,Returning,56.1
+ORD1239,2025-08-27,North,Clothing,4,55.8,0.1,Online,Returning,200.88
+ORD1240,2025-08-28,North,Home & Kitchen,7,67.45,0.05,Card,Returning,448.54
+ORD1241,2025-08-29,South,Electronics,2,161.89,0.0,Card,New,323.78
+ORD1242,2025-08-30,East,Home & Kitchen,5,75.5,0.0,Card,New,377.5
+ORD1243,2025-08-31,South,Electronics,4,152.22,0.1,Online,Returning,547.99
+ORD1244,2025-09-01,North,Home & Kitchen,1,42.99,0.2,Cash,New,34.39
+ORD1245,2025-09-02,North,Home & Kitchen,5,89.17,0.0,Cash,New,445.85
+ORD1246,2025-09-03,West,Electronics,6,132.08,0.1,Online,Returning,713.23
+ORD1247,2025-09-04,West,Books,5,17.94,0.05,Online,New,85.22
+ORD1248,2025-09-05,South,Clothing,2,60.08,0.2,Card,Returning,96.13
+ORD1249,2025-09-06,West,Books,2,15.82,0.1,Card,Returning,28.48
+ORD1250,2025-09-07,East,Electronics,3,124.98,0.2,UPI,Returning,299.95
+ORD1251,2025-09-08,West,Electronics,4,168.66,0.05,UPI,Returning,640.91
+ORD1252,2025-09-09,West,Clothing,4,80.91,0.0,Cash,Returning,323.64
+ORD1253,2025-09-10,East,Electronics,2,204.61,0.1,Card,Returning,368.3
+ORD1254,2025-09-11,South,Clothing,4,50.29,0.15,UPI,New,170.99
+ORD1255,2025-09-12,East,Home & Kitchen,3,62.99,0.2,Card,New,151.18
+ORD1256,2025-09-13,South,Electronics,5,180.97,0.2,Card,New,723.88
+ORD1257,2025-09-14,South,Home & Kitchen,6,42.82,0.2,Card,Returning,205.54
+ORD1258,2025-09-15,East,Electronics,5,188.29,0.15,Card,Returning,800.23
+ORD1259,2025-09-16,East,Electronics,1,121.36,0.05,Cash,New,115.29
+ORD1260,2025-09-17,East,Home & Kitchen,7,23.35,0.1,UPI,Returning,147.11
+ORD1261,2025-09-18,South,Books,1,7.16,0.0,UPI,New,7.16
+ORD1262,2025-09-19,South,Electronics,7,189.19,0.1,UPI,Returning,1191.9
+ORD1263,2025-09-20,North,Clothing,1,14.45,0.05,Cash,Returning,13.73
+ORD1264,2025-09-21,East,Books,4,13.42,0.0,Online,Returning,53.68
+ORD1265,2025-09-22,East,Books,1,15.02,0.05,Cash,New,14.27
+ORD1266,2025-09-23,West,Home & Kitchen,1,28.95,0.1,Cash,New,26.06
+ORD1267,2025-09-24,East,Clothing,5,35.11,0.05,Cash,Returning,166.77
+ORD1268,2025-09-25,South,Clothing,6,69.42,0.2,Cash,Returning,333.22
+ORD1269,2025-09-26,North,Home & Kitchen,1,13.44,0.1,Card,Returning,12.1
+ORD1270,2025-09-27,North,Home & Kitchen,7,93.06,0.2,Online,New,521.14
+ORD1271,2025-09-28,South,Clothing,3,78.52,0.15,Card,New,200.23
+ORD1272,2025-09-29,South,Electronics,3,97.59,0.0,UPI,New,292.77
+ORD1273,2025-09-30,South,Electronics,3,54.95,0.05,Cash,Returning,156.61
+ORD1274,2025-10-01,South,Books,4,23.03,0.15,UPI,New,78.3
+ORD1275,2025-10-02,West,Clothing,2,19.57,0.1,Card,New,35.23
+ORD1276,2025-10-03,North,Clothing,3,39.19,0.05,Online,New,111.69
+ORD1277,2025-10-04,South,Clothing,2,86.67,0.1,Card,Returning,156.01
+ORD1278,2025-10-05,North,Books,1,34.86,0.2,Card,Returning,27.89
+ORD1279,2025-10-06,South,Electronics,3,175.56,0.05,Online,Returning,500.35
+ORD1280,2025-10-07,East,Electronics,5,85.64,0.0,Cash,New,428.2
+ORD1281,2025-10-08,North,Clothing,6,65.01,0.05,Card,New,370.56
+ORD1282,2025-10-09,South,Clothing,3,66.43,0.2,Online,New,159.43
+ORD1283,2025-10-10,North,Home & Kitchen,3,50.01,0.15,Online,New,127.53
+ORD1284,2025-10-11,West,Clothing,6,61.27,0.2,Card,Returning,294.1
+ORD1285,2025-10-12,East,Clothing,5,10.86,0.2,UPI,Returning,43.44
+ORD1286,2025-10-13,North,Books,6,11.27,0.0,UPI,Returning,67.62
+ORD1287,2025-10-14,North,Electronics,7,127.39,0.05,Card,New,847.14
+ORD1288,2025-10-15,North,Home & Kitchen,6,28.05,0.0,Card,New,168.3
+ORD1289,2025-10-16,South,Home & Kitchen,7,28.26,0.0,Card,Returning,197.82
+ORD1290,2025-10-17,West,Clothing,3,76.9,0.2,Card,New,184.56
+ORD1291,2025-10-18,East,Books,3,34.67,0.2,UPI,New,83.21
+ORD1292,2025-10-19,West,Clothing,3,54.48,0.0,UPI,New,163.44
+ORD1293,2025-10-20,South,Books,2,30.17,0.15,Card,New,51.29
+ORD1294,2025-10-21,South,Clothing,6,89.23,0.1,UPI,Returning,481.84
+ORD1295,2025-10-22,South,Home & Kitchen,6,25.88,0.0,Card,Returning,155.28
+ORD1296,2025-10-23,North,Home & Kitchen,6,55.93,0.2,Online,New,268.46
+ORD1297,2025-10-24,West,Books,2,16.78,0.2,Card,Returning,26.85
+ORD1298,2025-10-25,North,Clothing,4,16.4,0.1,Online,New,59.04
+ORD1299,2025-10-26,South,Clothing,2,70.43,0.15,Cash,New,119.73
+ORD1300,2025-10-27,East,Electronics,7,109.59,0.05,Online,New,728.77
+ORD1301,2025-10-28,North,Clothing,2,47.55,0.15,Cash,Returning,80.83
+ORD1302,2025-10-29,South,Books,2,9.52,0.1,UPI,Returning,17.14
+ORD1303,2025-10-30,South,Electronics,4,60.28,0.2,Cash,Returning,192.9
+ORD1304,2025-10-31,South,Books,7,32.21,0.0,UPI,New,225.47
+ORD1305,2025-11-01,North,Home & Kitchen,7,16.38,0.0,Card,New,114.66
+ORD1306,2025-11-02,North,Electronics,1,70.41,0.2,UPI,Returning,56.33
+ORD1307,2025-11-03,North,Clothing,3,33.36,0.05,UPI,New,95.08
+ORD1308,2025-11-04,South,Home & Kitchen,2,60.04,0.05,Card,New,114.08
+ORD1309,2025-11-05,North,Clothing,3,56.92,0.15,Card,Returning,145.15
+ORD1310,2025-11-06,West,Electronics,4,121.19,0.0,Online,Returning,484.76
+ORD1311,2025-11-07,North,Home & Kitchen,2,20.24,0.1,Cash,New,36.43
+ORD1312,2025-11-08,East,Home & Kitchen,1,35.88,0.05,UPI,New,34.09
+ORD1313,2025-11-09,East,Electronics,4,189.5,0.0,Online,Returning,758.0
+ORD1314,2025-11-10,South,Clothing,1,61.01,0.2,Card,New,48.81
+ORD1315,2025-11-11,West,Electronics,2,151.58,0.0,UPI,New,303.16
+ORD1316,2025-11-12,North,Home & Kitchen,1,77.68,0.0,Online,New,77.68
+ORD1317,2025-11-13,North,Home & Kitchen,1,86.76,0.15,Cash,New,73.75
+ORD1318,2025-11-14,South,Home & Kitchen,4,17.69,0.2,UPI,Returning,56.61
+ORD1319,2025-11-15,North,Books,6,16.0,0.0,UPI,Returning,96.0
+ORD1320,2025-11-16,South,Books,6,21.19,0.15,Card,Returning,108.07
+ORD1321,2025-11-17,South,Clothing,1,37.08,0.1,Card,New,33.37
+ORD1322,2025-11-18,West,Electronics,1,189.67,0.2,Card,New,151.74
+ORD1323,2025-11-19,South,Home & Kitchen,3,59.29,0.0,Online,Returning,177.87
+ORD1324,2025-11-20,West,Books,5,28.06,0.2,Cash,New,112.24
+ORD1325,2025-11-21,West,Books,6,30.56,0.15,UPI,Returning,155.86
+ORD1326,2025-11-22,West,Electronics,6,,0.2,Online,Returning,592.46
+ORD1327,2025-11-23,North,Electronics,3,202.36,0.05,Card,New,576.73
+ORD1328,2025-11-24,West,Electronics,2,139.49,0.2,Card,Returning,223.18
+ORD1329,2025-11-25,East,Electronics,1,190.8,0.15,UPI,Returning,162.18
+ORD1330,2025-11-26,West,Home & Kitchen,2,45.38,0.0,Online,New,90.76
+ORD1331,2025-11-27,South,Home & Kitchen,1,60.88,0.2,Cash,Returning,48.7
+ORD1332,2025-11-28,West,Clothing,7,52.51,0.15,Online,New,312.43
+ORD1333,2025-11-29,East,Clothing,2,18.4,0.05,Card,Returning,34.96
+ORD1334,2025-11-30,North,Books,6,16.96,0.1,Online,Returning,91.58
+ORD1335,2025-12-01,South,Clothing,4,83.39,0.05,Card,New,316.88
+ORD1336,2025-12-02,North,Books,4,23.92,0.1,Card,Returning,86.11
+ORD1337,2025-12-03,West,Books,4,10.33,0.2,Cash,New,33.06
+ORD1338,2025-12-04,South,Clothing,6,37.11,0.2,Card,Returning,178.13
+ORD1339,2025-12-05,North,Electronics,1,62.36,0.05,Online,Returning,59.24
+ORD1340,2025-12-06,East,Books,1,5.74,0.2,Online,Returning,4.59
+ORD1341,2025-12-07,South,Home & Kitchen,3,102.89,0.1,Cash,Returning,277.8
+ORD1342,2025-12-08,North,Clothing,3,45.86,0.15,UPI,New,116.94
+ORD1343,2025-12-09,West,Home & Kitchen,4,42.14,0.15,Card,Returning,143.28
+ORD1344,2025-12-10,West,Home & Kitchen,6,70.65,0.1,Cash,New,381.51
+ORD1345,2025-12-11,East,Books,5,5.22,0.1,,Returning,23.49
+ORD1346,2025-12-12,East,Clothing,2,32.24,0.1,Online,New,58.03
+ORD1347,2025-12-13,South,Books,3,26.09,0.2,Cash,Returning,62.62
+ORD1348,2025-12-14,East,Books,6,24.01,0.05,Card,New,136.86
+ORD1349,2025-12-15,East,Electronics,2,216.45,0.05,Card,Returning,411.25
+ORD1350,2025-12-16,North,Electronics,4,145.97,0.05,Online,New,554.69
+ORD1351,2025-12-17,North,Home & Kitchen,4,58.8,0.0,Card,Returning,235.2
+ORD1352,2025-12-18,South,Electronics,6,173.48,0.05,Online,New,988.84
+ORD1353,2025-12-19,South,Clothing,6,82.27,0.0,Card,New,493.62
+ORD1354,2025-12-20,North,Clothing,4,67.66,0.0,Cash,New,270.64
+ORD1355,2025-12-21,North,Books,3,33.9,0.15,Online,New,86.44
+ORD1356,2025-12-22,West,Books,3,28.46,0.0,UPI,Returning,85.38
+ORD1357,2025-12-23,South,Electronics,3,194.03,0.1,Card,New,523.88
+ORD1358,2025-12-24,East,Books,2,8.42,0.15,Online,New,14.31
+ORD1359,2025-12-25,East,Electronics,5,167.82,0.15,Card,New,713.23
+ORD1360,2025-12-26,East,Home & Kitchen,2,55.13,0.1,Cash,New,99.23
+ORD1361,2025-12-27,East,Books,5,21.59,0.0,Online,Returning,107.95
+ORD1362,2025-12-28,South,Books,6,24.62,0.2,Cash,Returning,118.18
+ORD1363,2025-12-29,West,Electronics,7,214.11,0.2,Card,New,1199.02
+ORD1364,2025-12-30,South,Books,1,34.54,0.15,Online,Returning,29.36
+ORD1365,2025-12-31,West,Electronics,6,81.2,0.0,Card,Returning,487.2
+ORD1366,2026-01-01,South,Home & Kitchen,1,83.91,0.0,Cash,Returning,83.91
+ORD1367,2026-01-02,North,Clothing,3,70.0,0.05,Cash,Returning,199.5
+ORD1368,2026-01-03,West,Clothing,2,37.72,0.0,UPI,Returning,75.44
+ORD1369,2026-01-04,North,Electronics,2,49.15,0.2,UPI,New,78.64
+ORD1370,2026-01-05,West,Books,2,6.23,0.05,Card,Returning,11.84
+ORD1371,2026-01-06,North,Clothing,1,72.19,0.05,Online,New,68.58
+ORD1372,2026-01-07,North,Home & Kitchen,6,59.99,0.2,Card,New,287.95
+ORD1373,2026-01-08,East,Clothing,1,88.84,0.2,UPI,Returning,71.07
+ORD1374,2026-01-09,West,Clothing,3,47.2,0.05,Cash,New,134.52
+ORD1375,2026-01-10,South,Books,5,34.34,0.05,Cash,Returning,163.12
+ORD1376,2026-01-11,North,Electronics,7,105.26,0.1,Cash,Returning,663.14
+ORD1377,2026-01-12,North,Home & Kitchen,6,89.78,0.15,Cash,Returning,457.88
+ORD1378,2026-01-13,West,Home & Kitchen,1,20.31,0.2,Cash,New,16.25
+ORD1379,2026-01-14,East,Clothing,7,54.44,0.2,Online,New,304.86
+ORD1380,2026-01-15,North,Clothing,5,74.16,0.2,UPI,New,296.64
+ORD1381,2026-01-16,South,Electronics,2,205.32,0.0,Online,Returning,410.64
+ORD1382,2026-01-17,South,Books,4,29.68,0.05,Online,New,112.78
+ORD1383,2026-01-18,North,Books,7,6.11,0.1,Online,Returning,38.49
+ORD1384,2026-01-19,West,Electronics,3,97.68,0.0,Online,New,293.04
+ORD1385,2026-01-20,East,Electronics,2,34.5,0.05,Online,New,65.55
+ORD1386,2026-01-21,North,Electronics,7,46.31,0.0,Card,New,324.17
+ORD1387,2026-01-22,East,Electronics,7,156.68,0.2,Online,New,877.41
+ORD1388,2026-01-23,South,Books,7,26.4,0.0,Cash,New,184.8
+ORD1389,2026-01-24,North,Books,7,28.21,0.0,UPI,New,197.47
+ORD1390,2026-01-25,South,Electronics,7,193.76,0.0,Cash,Returning,1356.32
+ORD1391,2026-01-26,North,Home & Kitchen,4,84.46,0.0,UPI,Returning,337.84
+ORD1392,2026-01-27,North,Electronics,2,181.17,0.1,Cash,Returning,326.11
+ORD1393,2026-01-28,West,Clothing,5,13.92,0.05,Online,New,66.12
+ORD1394,2026-01-29,East,Home & Kitchen,2,34.98,0.2,Card,New,55.97
+ORD1395,2026-01-30,North,Home & Kitchen,4,72.95,0.05,UPI,Returning,277.21
+ORD1396,2026-01-31,West,Books,5,30.74,0.1,Online,Returning,138.33
+ORD1397,2026-02-01,East,Electronics,7,25.88,0.15,UPI,Returning,153.99
+ORD1398,2026-02-02,West,Electronics,3,125.35,0.15,Online,New,319.64
+ORD1399,2026-02-03,East,Clothing,2,64.18,0.15,Card,New,109.11
+ORD1400,2026-02-04,South,Clothing,6,12.37,0.05,Cash,Returning,70.51
+ORD1401,2026-02-05,East,Books,1,17.04,0.1,Online,Returning,15.34
+ORD1402,2026-02-06,East,Books,4,31.87,0.2,Online,Returning,101.98
+ORD1403,2026-02-07,East,Clothing,6,63.73,0.2,Card,Returning,305.9
+ORD1404,2026-02-08,North,Books,4,12.13,0.15,Online,New,41.24
+ORD1405,2026-02-09,South,Clothing,3,78.22,0.15,UPI,Returning,199.46
+ORD1406,2026-02-10,North,Home & Kitchen,6,46.11,0.2,UPI,Returning,221.33
+ORD1407,2026-02-11,South,Clothing,3,78.27,0.15,UPI,Returning,199.59
+ORD1408,2026-02-12,North,Electronics,5,83.29,0.2,Cash,Returning,333.16
+ORD1409,2026-02-13,North,Books,4,22.71,0.0,Cash,New,90.84
+ORD1410,2026-02-14,West,Electronics,1,102.4,0.05,UPI,Returning,97.28
+ORD1411,2026-02-15,North,Electronics,4,78.59,0.0,Card,New,314.36
+ORD1412,2026-02-16,West,Electronics,1,197.88,0.0,Online,Returning,197.88
+ORD1413,2026-02-17,North,Clothing,7,25.01,0.1,Card,New,157.56
+ORD1414,2026-02-18,West,Electronics,5,41.54,0.05,Card,Returning,197.31
+ORD1415,2026-02-19,South,Electronics,3,91.68,0.1,Cash,Returning,247.54
+ORD1416,2026-02-20,East,Home & Kitchen,4,82.33,0.1,UPI,New,296.39
+ORD1417,2026-02-21,South,Books,5,29.22,0.15,Cash,New,124.18
+ORD1418,2026-02-22,South,Electronics,2,219.75,0.2,Online,Returning,351.6
+ORD1419,2026-02-23,South,Clothing,3,33.71,0.2,Card,New,80.9
+ORD1420,2026-02-24,East,Home & Kitchen,3,51.98,0.05,UPI,Returning,148.14
+ORD1421,2026-02-25,,Books,2,9.1,0.05,Cash,Returning,17.29
+ORD1422,2026-02-26,East,Home & Kitchen,6,68.34,0.15,Online,Returning,348.53
+ORD1423,2026-02-27,West,Books,1,34.93,0.0,Cash,New,34.93
+ORD1424,2026-02-28,South,Home & Kitchen,6,80.69,0.1,UPI,New,435.73
+ORD1425,2026-03-01,South,Clothing,3,57.62,0.1,Cash,Returning,155.57
+ORD1426,2026-03-02,North,Electronics,4,101.51,0.0,Online,Returning,406.04
+ORD1427,2026-03-03,South,Books,2,32.46,0.15,UPI,Returning,55.18
+ORD1428,2026-03-04,North,Books,3,19.91,0.05,Online,New,56.74
+ORD1429,2026-03-05,North,Electronics,6,51.2,0.0,Online,Returning,307.2
+ORD1430,2026-03-06,West,Home & Kitchen,2,47.81,0.15,UPI,Returning,81.28
+ORD1431,2026-03-07,North,Electronics,1,38.1,0.0,Card,Returning,38.1
+ORD1432,2026-03-08,South,Home & Kitchen,4,31.79,0.15,Online,New,108.09
+ORD1433,2026-03-09,West,Books,2,5.53,0.0,Card,Returning,11.06
+ORD1434,2026-03-10,West,Electronics,3,113.39,0.1,UPI,Returning,306.15
+ORD1435,2026-03-11,North,Clothing,4,60.76,0.2,Card,New,194.43
+ORD1436,2026-03-12,North,Electronics,4,91.94,0.05,Cash,Returning,349.37
+ORD1437,2026-03-13,South,Home & Kitchen,5,53.2,0.15,UPI,Returning,226.1
+ORD1438,2026-03-14,East,Books,5,33.78,0.15,Cash,New,143.56
+ORD1439,2026-03-15,West,Electronics,6,171.63,0.2,Online,Returning,823.82
+ORD1440,2026-03-16,North,Clothing,1,53.27,0.0,Online,Returning,53.27
+ORD1441,2026-03-17,North,Books,3,13.54,0.15,Online,Returning,34.53
+ORD1442,2026-03-18,South,Clothing,1,81.76,0.2,,New,65.41
+ORD1443,2026-03-19,West,Electronics,1,70.84,0.15,UPI,Returning,60.21
+ORD1444,2026-03-20,North,Clothing,2,36.03,0.0,Card,Returning,72.06
+ORD1445,2026-03-21,South,Home & Kitchen,5,101.09,0.2,Online,New,404.36
+ORD1446,2026-03-22,North,Home & Kitchen,7,63.9,0.0,Cash,Returning,447.3
+ORD1447,2026-03-23,North,Clothing,6,69.39,0.1,UPI,New,374.71
+ORD1448,2026-03-24,West,Books,5,22.72,0.1,Cash,New,102.24
+ORD1449,2026-03-25,North,Home & Kitchen,6,76.04,0.1,Cash,Returning,410.62
+ORD1450,2026-03-26,South,Clothing,2,33.95,0.1,UPI,New,61.11
+ORD1451,2026-03-27,West,Books,6,12.24,0.0,UPI,New,73.44
+ORD1452,2026-03-28,East,Books,7,14.67,0.1,Card,New,92.42
+ORD1453,2026-03-29,North,Clothing,1,22.44,0.2,UPI,Returning,17.95
+ORD1454,2026-03-30,South,Electronics,4,195.49,0.1,UPI,New,703.76
+ORD1455,2026-03-31,West,Home & Kitchen,6,39.76,0.05,Online,Returning,226.63
+ORD1456,2026-04-01,South,Home & Kitchen,4,67.03,0.2,Online,Returning,214.5
+ORD1457,2026-04-02,East,Electronics,6,179.44,0.0,Online,Returning,1076.64
+ORD1458,2026-04-03,East,Home & Kitchen,7,88.81,0.1,Card,Returning,559.5
+ORD1459,2026-04-04,East,Books,4,18.15,0.1,Online,New,65.34
+ORD1460,2026-04-05,North,Electronics,1,117.87,0.1,UPI,New,106.08
+ORD1461,2026-04-06,West,Home & Kitchen,3,109.48,0.2,UPI,Returning,262.75
+ORD1462,2026-04-07,West,Electronics,2,156.55,0.1,Online,Returning,281.79
+ORD1463,2026-04-08,North,Home & Kitchen,4,91.83,0.2,Online,Returning,293.86
+ORD1464,2026-04-09,West,Clothing,5,82.2,0.0,Card,New,411.0
+ORD1465,2026-04-10,West,Electronics,4,178.58,0.15,UPI,New,607.17
+ORD1466,2026-04-11,East,Books,2,10.56,0.1,Cash,Returning,19.01
+ORD1467,2026-04-12,South,Electronics,3,134.62,0.05,Cash,Returning,383.67
+ORD1468,2026-04-13,South,Home & Kitchen,5,21.99,0.05,UPI,New,104.45
+ORD1469,2026-04-14,West,Electronics,1,152.32,0.15,Cash,Returning,129.47
+ORD1470,2026-04-15,North,Books,2,33.66,0.15,Online,Returning,57.22
+ORD1471,2026-04-16,West,Home & Kitchen,7,62.25,0.15,Card,New,370.39
+ORD1472,2026-04-17,West,Books,1,17.99,0.0,Cash,Returning,17.99
+ORD1473,2026-04-18,East,Clothing,3,12.87,0.1,Cash,New,34.75
+ORD1474,2026-04-19,South,Clothing,2,86.78,0.2,Online,New,138.85
+ORD1475,2026-04-20,East,Home & Kitchen,1,,0.0,UPI,New,22.09
+ORD1476,2026-04-21,North,Books,3,6.23,0.1,Card,Returning,16.82
+ORD1477,2026-04-22,West,Books,4,12.38,0.1,Cash,Returning,44.57
+ORD1478,2026-04-23,South,Electronics,2,37.78,0.2,Cash,Returning,60.45
+ORD1479,2026-04-24,North,Home & Kitchen,1,56.6,0.05,UPI,Returning,53.77
+ORD1480,2026-04-25,West,Electronics,1,125.64,0.1,Online,New,113.08
+ORD1481,2026-04-26,East,Clothing,5,35.01,0.15,Online,New,148.79
+ORD1482,2026-04-27,East,Books,7,6.53,0.0,Card,New,45.71
+ORD1483,2026-04-28,North,Clothing,2,18.93,0.2,Online,Returning,30.29
+ORD1484,2026-04-29,West,Books,3,16.54,0.2,Card,Returning,39.7
+ORD1485,2026-04-30,East,Clothing,3,14.84,0.15,UPI,Returning,37.84
+ORD1486,2026-05-01,West,Electronics,3,161.15,0.15,Card,New,410.93
+ORD1487,2026-05-02,West,Clothing,2,26.56,0.15,UPI,New,45.15
+ORD1488,2026-05-03,North,Home & Kitchen,1,41.6,0.15,Online,New,35.36
+ORD1489,2026-05-04,North,Books,4,16.82,0.2,UPI,New,53.82
+ORD1490,2026-05-05,West,Home & Kitchen,3,52.83,0.1,Cash,New,142.64
+ORD1491,2026-05-06,East,Books,3,5.05,0.1,Card,Returning,13.64
+ORD1492,2026-05-07,South,Books,2,8.36,0.15,Cash,Returning,14.21
+ORD1493,2026-05-08,South,Books,7,30.88,0.0,UPI,New,216.16
+ORD1494,2026-05-09,East,Home & Kitchen,5,12.12,0.2,Cash,New,48.48
+ORD1495,2026-05-10,West,Clothing,3,50.65,0.15,Online,Returning,129.16
+ORD1496,2026-05-11,North,Clothing,2,49.16,0.15,Cash,New,83.57
+ORD1497,2026-05-12,East,Electronics,6,89.95,0.05,Card,New,512.72
+ORD1498,2026-05-13,West,Clothing,7,44.51,0.05,UPI,Returning,295.99
+ORD1499,2026-05-14,South,Books,1,28.42,0.1,Card,Returning,25.58
+ORD1500,2026-05-15,South,Clothing,7,77.3,0.15,UPI,Returning,459.94
+ORD1006,2025-01-06,North,Books,1,27.38,0.0,UPI,Returning,27.38
+ORD1026,2025-01-26,North,Home & Kitchen,4,50.58,0.05,Cash,New,192.2
+ORD1081,2025-03-22,South,Books,6,27.05,0.05,UPI,Returning,154.18

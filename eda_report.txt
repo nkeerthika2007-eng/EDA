@@ -1,0 +1,30 @@
+EXPLORATORY DATA ANALYSIS REPORT
+Prepared by: N.Keerthika
+Internship: Thiranex Internship
+Project: Retail Sales Data Analysis
+
+DATASET
+This project uses a synthetic sample of retail orders. It is fictional, contains no personal information about the author, and does not represent a real business.
+Rows in source file: 503
+Rows after duplicate removal: 500
+Columns: 10
+
+DATA QUALITY
+Duplicate rows removed: 3
+Missing values were inspected and filled using median for numeric data and mode for categorical data.
+
+KEY OBSERVATIONS
+Total sample sales: 111,901.96
+Average sales per order: 223.80
+Highest-sales category: Electronics
+Highest-sales region: East
+
+ANALYSIS
+- Dataset structure and data types
+- Descriptive statistical summaries
+- Missing-value and duplicate checks
+- Category, regional, and monthly sales patterns
+- Correlation analysis
+- Visualisations and written interpretation
+
+These results describe only this fictional dataset and must not be treated as real market findings.
